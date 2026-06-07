@@ -1,0 +1,2038 @@
+CRITICAL - 2025-08-22 00:04:11 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 00:04:26 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 00:57:38 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 01:18:52 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 01:20:43 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 01:50:48 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 02:59:14 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Login.php is not a valid controller name')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 03:00:13 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller or its method is not found: \\App\\Controllers\\Login::index')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 03:21:22 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 03:31:15 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 03:57:35 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 03:57:35 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 05:34:21 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 05:34:23 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 05:34:27 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 05:34:34 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 06:14:30 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 07:07:36 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 07:10:47 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 07:20:59 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 07:31:01 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 07:40:44 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 07:50:45 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:00:54 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:10:47 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:16:36 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:16:36 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:16:49 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:17:13 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:20:45 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:20:47 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:25:16 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}(', is not a valid controller name')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:35:13 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:35:30 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:40:50 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:41:15 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:42:26 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:48:06 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:48:22 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:50:24 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:50:26 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:50:28 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:50:45 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:54:41 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:54:48 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:54:51 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:54:54 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 08:56:55 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:02:02 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:07:39 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Kia/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:20:58 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:22:12 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:28:39 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:28:41 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:28:43 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:28:53 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:29:06 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:30:53 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:30:55 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:31:28 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:32:10 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:40:49 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:40:55 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:41:40 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:41:56 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:42:06 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:43:31 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:43:33 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:47:01 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:50:47 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:50:52 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKel')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKel', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(325): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKel', [...])
+ 6 APPPATH\Controllers\Wilayah.php(81): App\Libraries\WilayahLib->getKel(32, 16, '1')
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Wilayah->getKelLokal()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Wilayah))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:50:53 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Kk/savePermohonanTambahJiwa', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:51:18 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 09:57:48 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller or its method is not found: \\App\\Controllers\\Custom::download')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:00:45 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:01:13 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:02:48 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:02:58 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:05:08 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:07:40 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:10:51 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:11:05 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:14:44 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:18:31 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:20:45 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:30:50 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:31:02 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:34:03 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Skpwni/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:39:45 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Skpwni/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:51:04 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:53:14 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:55:32 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:56:47 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:57:23 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 10:59:33 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:00:48 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:02:39 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:07:27 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:10:45 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:26:05 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:26:54 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:27:00 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:30:38 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:34:30 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:37:45 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:46:22 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:50:45 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:53:11 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:54:05 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:56:46 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:57:48 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:59:41 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 11:59:44 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:00:46 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:13:32 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:20:32 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:30:57 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:32:54 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:33:09 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:33:30 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:33:59 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:35:46 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Kia/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:36:55 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:37:05 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:37:51 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:39:42 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:40:02 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:50:52 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:51:19 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 12:52:27 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:15:05 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:20:23 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:20:49 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:27:15 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:30:46 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:32:32 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:33:03 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:39:59 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:41:04 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKel')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKel', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(325): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKel', [...])
+ 6 APPPATH\Controllers\Wilayah.php(81): App\Libraries\WilayahLib->getKel(32, 16, '7')
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Wilayah->getKelLokal()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Wilayah))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:41:37 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:52:33 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:52:43 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 13:52:59 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:00:48 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:00:52 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:01:10 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:10:47 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:17:34 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:20:51 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:24:00 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:30:45 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:37:12 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:37:28 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:37:48 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:38:36 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:38:37 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:39:21 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:41:14 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:44:58 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:50:46 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:55:22 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 14:57:29 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:00:46 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:04:12 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:11:39 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller or its method is not found: \\App\\Controllers\\Custom::images')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:14:43 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:21:03 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller or its method is not found: \\App\\Controllers\\H::index')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:31:11 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:34:10 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:34:29 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:34:59 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:37:04 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:37:20 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:40:51 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:42:45 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:46:41 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:50:06 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:51:05 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 15:58:20 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 16:11:55 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 16:12:09 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 16:15:06 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 16:40:44 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 16:50:49 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 17:20:50 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKel')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKel', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(325): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKel', [...])
+ 6 APPPATH\Controllers\Wilayah.php(81): App\Libraries\WilayahLib->getKel(32, 16, '15')
+ 7 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Wilayah->getKelLokal()
+ 8 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Wilayah))
+ 9 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 17:29:13 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 17:29:29 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 17:48:04 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 17:50:51 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:00:59 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:46:18 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:28 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:36 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:40 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:44 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:50 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:54 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 18:57:58 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:00:15 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:00:47 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:07:44 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:14:40 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:20:55 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:22:30 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:24:43 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 19:40:58 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:01:00 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:18:15 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:21:39 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:25:20 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:25:59 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:27:02 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:27:47 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:30:53 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:34:41 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:41:00 --> 22 : The requested URL returned error: 500 Internal Server Error
+in SYSTEMPATH\HTTP\CURLRequest.php on line 666.
+ 1 SYSTEMPATH\HTTP\CURLRequest.php(666): CodeIgniter\HTTP\Exceptions\HTTPException::forCurlError('22', 'The requested URL returned error: 500 Internal Server Error')
+ 2 SYSTEMPATH\HTTP\CURLRequest.php(372): CodeIgniter\HTTP\CURLRequest->sendRequest([...])
+ 3 SYSTEMPATH\HTTP\CURLRequest.php(134): CodeIgniter\HTTP\CURLRequest->send('post', 'http://10.32.16.155:8110/api/wilayah/getKec')
+ 4 SYSTEMPATH\HTTP\CURLRequest.php(207): CodeIgniter\HTTP\CURLRequest->request('post', 'http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 5 APPPATH\Libraries\WilayahLib.php(191): CodeIgniter\HTTP\CURLRequest->post('http://10.32.16.155:8110/api/wilayah/getKec', [...])
+ 6 APPPATH\Views\Home\daftar.php(54): App\Libraries\WilayahLib->showKec('input[KEC]', [...])
+ 7 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Home\\daftar.php')
+ 8 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Home/daftar', [], true)
+10 APPPATH\Controllers\Home.php(200): view('Home/daftar')
+11 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->daftar()
+12 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:43:31 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:58:37 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:59:05 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 20:59:32 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:00:10 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:02:49 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller or its method is not found: \\App\\Controllers\\Login::index')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:05:18 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:10:45 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:16:40 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:20:11 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 21:41:56 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller method is not found: "index"')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 22:00:47 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 22:51:12 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:21:05 --> Invalid argument supplied for foreach()
+in APPPATH\Views\Beranda\Personal\listPantauPermohonan.php on line 10.
+ 1 APPPATH\Views\Beranda\Personal\listPantauPermohonan.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Invalid argument supplied for foreach()', 'APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php', 10, [...])
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\Beranda\\Personal\\listPantauPermohonan.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1177): CodeIgniter\View\View->render('Beranda/Personal/listPantauPermohonan', [], true)
+ 5 APPPATH\Controllers\Beranda\Personal.php(70): view('Beranda/Personal/listPantauPermohonan', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Beranda\Personal->listPantauPermohonan()
+ 7 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Beranda\Personal))
+ 8 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:49:59 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:55:02 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:56:54 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:57:10 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:57:35 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:59:27 --> ini_set(): Headers already sent. You cannot change the session module's ini settings at this time
+in SYSTEMPATH\Session\Session.php on line 302.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'ini_set(): Headers already sent. You cannot change the session module\'s ini settings at this time', 'SYSTEMPATH\\Session\\Session.php', 302, [])
+ 2 SYSTEMPATH\Session\Session.php(302): ini_set('session.name', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(240): CodeIgniter\Session\Session->configure()
+ 4 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 6 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 7 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 8 APPPATH\Filters\LoginFilter.php(10): service('session')
+ 9 SYSTEMPATH\Filters\Filters.php(173): App\Filters\LoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+10 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('Pengajuan/Akte_kelahiran/savePermohonan', 'before')
+11 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-08-22 23:59:50 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 89.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 89, [...])
+ 2 APPPATH\Controllers\Home.php(89): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

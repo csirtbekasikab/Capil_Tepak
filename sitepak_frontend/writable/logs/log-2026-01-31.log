@@ -1,0 +1,133 @@
+CRITICAL - 2026-01-31 00:12:47 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 02:22:34 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 04:42:38 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 05:12:36 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 07:02:32 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 07:12:24 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 08:12:26 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 09:02:48 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 09:22:25 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 11:22:19 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 12:13:05 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 14:30:25 --> Class 'App\Models\LogPentesModel' not found
+in APPPATH\Config\Routes.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(954): CodeIgniter\Router\RouteCollection->Config\{closure}('Controller or its method is not found: \\App\\Controllers\\Custom::images')
+ 2 SYSTEMPATH\CodeIgniter.php(387): CodeIgniter\CodeIgniter->display404errors(Object(CodeIgniter\Exceptions\PageNotFoundException))
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 14:52:21 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 15:02:34 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 15:12:42 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 18:22:24 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-01-31 23:42:23 --> array_key_exists() expects parameter 2 to be array, null given
+in APPPATH\Controllers\Home.php on line 91.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'array_key_exists() expects parameter 2 to be array, null given', 'APPPATH\\Controllers\\Home.php', 91, [...])
+ 2 APPPATH\Controllers\Home.php(91): array_key_exists('nik', null)
+ 3 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\Home->login()
+ 4 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

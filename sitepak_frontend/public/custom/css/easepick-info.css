@@ -1,0 +1,19 @@
+.calendar {
+  width: 330px;
+}
+.calendar>.days-grid>.day .antrian-full {
+  font-size: 10px;
+  font-weight: 900;
+  color: #08503c;
+}
+.calendar>.days-grid>.day.selected .antrian-full {
+  color: #fff;
+}
+.calendar>.days-grid>.day .libur-nasional {
+  font-size: 10px;
+  font-weight: 900;
+  color: #b91c1c;
+}
+.calendar>.days-grid>.day.selected .libur-nasional {
+  color: #fff;
+}

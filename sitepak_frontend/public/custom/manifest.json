@@ -1,0 +1,34 @@
+{
+  "short_name": "Sitepak",
+  "name": "Sitepak",
+  "theme_color": "#FFF",
+  "background_color": "#FFF",
+  "display": "standalone",
+  "icons": [
+    {
+        "src": "/sitepak/public/custom/images/icon-192.png",
+        "sizes": "192x192",
+        "type": "image/png",
+        "purpose": "any maskable"
+    },
+    {
+        "src": "/sitepak/public/custom/images/icon-256.png",
+        "sizes": "256x256",
+        "type": "image/png",
+        "purpose": "any maskable"
+    },
+    {
+        "src": "/sitepak/public/custom/images/icon-384.png",
+        "sizes": "384x384",
+        "type": "image/png",
+        "purpose": "any maskable"
+    },
+    {
+        "src": "/sitepak/public/custom/images/icon-512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/sitepak/public/"
+}

@@ -1,0 +1,151 @@
+CRITICAL - 2026-05-25 12:37:02 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:04 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:04 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:05 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:05 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:05 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:05 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:05 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:06 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:06 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 12:37:26 --> Use of "parent" in callables is deprecated
+in APPPATH\Config\Cache.php on line 121.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(8192, 'Use of "parent" in callables is deprecated', 'APPPATH\\Config\\Cache.php', 121)
+ 2 APPPATH\Config\Cache.php(121): call_user_func_array('parent::__construct', [])
+ 3 SYSTEMPATH\CodeIgniter.php(354): Config\Cache->__construct()
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 14:01:35 --> Unable to connect to the database.
+Main connection [MySQLi]: A socket operation was attempted to an unreachable network.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Session\Handlers\DatabaseHandler.php(109): CodeIgniter\Database\BaseConnection->initialize()
+ 2 [internal function]: CodeIgniter\Session\Handlers\DatabaseHandler->open('ci_sessions', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(928): session_start()
+ 4 SYSTEMPATH\Session\Session.php(250): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 7 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 9 APPPATH\Filters\NotLoginFilter.php(8): service('session')
+10 SYSTEMPATH\Filters\Filters.php(173): App\Filters\NotLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+11 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('E:\\', 'before')
+12 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 14:01:37 --> Unable to connect to the database.
+Main connection [MySQLi]: A socket operation was attempted to an unreachable network.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Session\Handlers\DatabaseHandler.php(109): CodeIgniter\Database\BaseConnection->initialize()
+ 2 [internal function]: CodeIgniter\Session\Handlers\DatabaseHandler->open('ci_sessions', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(928): session_start()
+ 4 SYSTEMPATH\Session\Session.php(250): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 7 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 9 APPPATH\Filters\NotLoginFilter.php(8): service('session')
+10 SYSTEMPATH\Filters\Filters.php(173): App\Filters\NotLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+11 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('E:\\', 'before')
+12 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 14:01:45 --> Unable to connect to the database.
+Main connection [MySQLi]: A socket operation was attempted to an unreachable network.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Session\Handlers\DatabaseHandler.php(109): CodeIgniter\Database\BaseConnection->initialize()
+ 2 [internal function]: CodeIgniter\Session\Handlers\DatabaseHandler->open('ci_sessions', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(928): session_start()
+ 4 SYSTEMPATH\Session\Session.php(250): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 7 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 9 APPPATH\Filters\NotLoginFilter.php(8): service('session')
+10 SYSTEMPATH\Filters\Filters.php(173): App\Filters\NotLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+11 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('E:\\', 'before')
+12 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 14:02:13 --> Unable to connect to the database.
+Main connection [MySQLi]: A socket operation was attempted to an unreachable network.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Session\Handlers\DatabaseHandler.php(109): CodeIgniter\Database\BaseConnection->initialize()
+ 2 [internal function]: CodeIgniter\Session\Handlers\DatabaseHandler->open('ci_sessions', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(928): session_start()
+ 4 SYSTEMPATH\Session\Session.php(250): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 7 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 9 APPPATH\Filters\NotLoginFilter.php(8): service('session')
+10 SYSTEMPATH\Filters\Filters.php(173): App\Filters\NotLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+11 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('E:\\', 'before')
+12 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-25 14:02:18 --> Unable to connect to the database.
+Main connection [MySQLi]: A socket operation was attempted to an unreachable network.
+
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Session\Handlers\DatabaseHandler.php(109): CodeIgniter\Database\BaseConnection->initialize()
+ 2 [internal function]: CodeIgniter\Session\Handlers\DatabaseHandler->open('ci_sessions', 'ci_session')
+ 3 SYSTEMPATH\Session\Session.php(928): session_start()
+ 4 SYSTEMPATH\Session\Session.php(250): CodeIgniter\Session\Session->startSession()
+ 5 SYSTEMPATH\Config\Services.php(674): CodeIgniter\Session\Session->start()
+ 6 SYSTEMPATH\Config\BaseService.php(193): CodeIgniter\Config\Services::session(Object(Config\App), false)
+ 7 SYSTEMPATH\Config\Services.php(641): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Common.php(1007): CodeIgniter\Config\Services::session()
+ 9 APPPATH\Filters\NotLoginFilter.php(8): service('session')
+10 SYSTEMPATH\Filters\Filters.php(173): App\Filters\NotLoginFilter->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+11 SYSTEMPATH\CodeIgniter.php(473): CodeIgniter\Filters\Filters->run('E:\\', 'before')
+12 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()

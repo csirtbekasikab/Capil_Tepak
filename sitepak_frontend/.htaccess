@@ -1,0 +1,18 @@
+<IfModule authz_core_module>
+    Require all denied
+</IfModule>
+<IfModule !authz_core_module>
+    Deny from all
+</IfModule>
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always unset X-Powered-By
+    Header set Server "Disdukcapil-Secure"
+    Header always set Content-Security-Policy "frame-ancestors 'self';"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+<FilesMatch "^\.ht">
+    Require all denied
+</FilesMatch>
+Header set Permissions-Policy "geolocation=(self), microphone=(), camera=()"
+Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
